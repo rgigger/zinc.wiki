@@ -8,7 +8,7 @@
 
 ### Tutorials
 * To get started first read [the README file][1].
-* [Add session support to your project][AddingSessions].
+* [[AddingSessions]] Add session support to your project.
 
 
 [1]: https://github.com/rgigger/zinc#readme
