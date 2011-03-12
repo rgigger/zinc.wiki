@@ -1,4 +1,4 @@
-== Planned Features
+## Planned Features
 
   * Library for creating CLI applications
   * Authentication module

@@ -1,4 +1,4 @@
-== Features
+## Features
 
   * Front Controller
   * Database connection and query management

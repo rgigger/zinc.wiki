@@ -1,4 +1,4 @@
-== History
+## History
 
 Zinc began about 10 years ago as a collection of functions wrapping the mysql_* functions in a database abstraction
 layer. It later added a front controller, and integration with the "Smarty template system":http://smarty.net. The

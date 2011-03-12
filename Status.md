@@ -1,4 +1,4 @@
-== Status
+## Status
 
 Zinc is under fairly constant development. The API remains fairly stable but occasionally it does break. The first
 release of Zinc will be 0.1. We will develop and publish a roadmap of features that must be implemented before we get to
