@@ -8,6 +8,7 @@
 
 ### Tutorials
 * [README][1]: Read this file to get started.
+* [[UsingZones]]: Zinc front controllers are called Zones.
 * [[UsingDatabase]]: Using a database with Zinc.
 * [[SuingSessions]]: Add session support to your project.
 * [[UsingConfig]]: Using the Zinc configuation system.
