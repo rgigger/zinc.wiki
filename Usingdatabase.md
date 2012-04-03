@@ -1,7 +1,7 @@
 # Using Databases
 Before reading this tutorial you may want to familiarize yourself with these pages: [[MVC]] and [[AppInstanceLayout]].
 ###Configuration
-Add a section to <instanceDir>/config.yaml:  
+Add a section to `<instanceDir>/config.yaml`:  
 
     zinc:
         db:
