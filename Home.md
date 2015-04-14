@@ -5,7 +5,6 @@
 * [[Status]]
 * [[CurrentFeatures]]
 * [[PlannedFeatures]]
-* [[MVC]]: Discussion of the term "MVC" as it relates to Zinc.
 * [[AppInstanceLayout]]: Introduction to the layout of the files in a new Zinc application and instance. 
 
 ### Tutorials
